@@ -8,7 +8,7 @@ Windows Forms ile geliştirilmiş Flappy Bird benzeri masaüstü oyunu. Nesne Ta
 - Visual Studio
 
 ## Kurulum ve Çalıştırma
-1. Repoyu klonla: `git clone https://github.com/saryaasu/FlappyBird.git`
+1. Repoyu klonla: `git clone https://github.com/saryaasu/YMH219-FlappyBird.git`
 2. `FlappyBird.slnx` dosyasını Visual Studio ile aç
 3. **F5** ile çalıştır
 
