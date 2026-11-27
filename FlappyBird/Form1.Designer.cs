@@ -28,10 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            SuspendLayout();
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Text = "Form1";
+            BackColor = Color.SkyBlue;
+            ClientSize = new Size(482, 653);
+            Cursor = Cursors.PanNW;
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            KeyPreview = true;
+            MaximizeBox = false;
+            Name = "Form1";
+            RightToLeftLayout = true;
+            ShowInTaskbar = false;
+            Text = "Flappy Bird";
+            ResumeLayout(false);
         }
 
         #endregion
