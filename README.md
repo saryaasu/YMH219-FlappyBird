@@ -29,14 +29,13 @@ Windows Forms ile geliştirilmiş Flappy Bird benzeri masaüstü oyunu. Nesne Ta
 ## Ekran Görüntüleri
 
 ### Oyun Ekranı
-![Oyun](oyun.png)
+![Oyun](screenshots/oyun.png)
 
 ### Game Over Ekranı
-![Game Over](gameover.png)
+![Game Over](screenshots/gameover.png)
 
 ### Skor Ekranı
-
-![Skor](skor.png)
+![Skor](screenshots/skor.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - En yüksek skor kaydedilmiyor
